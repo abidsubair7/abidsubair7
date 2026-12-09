@@ -1,157 +1,203 @@
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                    ABID SUBAIR | SPACE EDITION                 -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-# ABID SUBAIR
-
-### Python Developer / Django Developer / Full Stack Developer
-
-<!-- Profile -->
-
-<a href="https://abidsubair.vercel.app/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=ABID%20SUBAIR&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Experiences&descAlignY=60&descSize=16" width="100%" />
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0f172a,60:312e81,100:0891b2&height=280&section=header&text=ABID%20SUBAIR&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SPACE%20EXPLORER&descAlignY=60&descSize=16"/>
 
 <br/>
 
-### BUILD. CREATE. INNOVATE.
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Initializing+Developer+Mission...;Python+%7C+Django+%7C+React;Building+Digital+Universes;Exploring+the+Future+of+Technology" />
 
-Turning ideas into practical digital experiences with Python, Django, and modern web technologies.
+<br/>
 
-<a href="https://abidsubair.vercel.app/">Portfolio</a> ·
-<a href="https://github.com/abidsubair7">GitHub</a> ·
-<a href="https://www.linkedin.com/in/abidsubair">LinkedIn</a>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
 
 </div>
 
 ---
 
-## About Me
+<div align="center">
+
+## ◈ MISSION CONTROL ◈
+
+`STATUS: ONLINE` &nbsp; `SECTOR: DEVELOPMENT` &nbsp; `MISSION: INNOVATION`
+
+</div>
+
+<table>
+<tr>
+<td width="60%">
+
+### 🧑‍🚀 Astronaut Profile
 
 ```python
-class Developer:
-    def __init__(self):
-        self.name = "Abid Subair"
-        self.role = "Full Stack Developer"
-        self.education = "B.Com Computer Application"
-        self.languages = ["Python", "JavaScript"]
-        self.frameworks = ["Django", "FastAPI", "React"]
-        self.databases = ["MySQL", "SQLite"]
+class AbidSubair:
 
-    def currently_learning(self):
-        return ["React", "Advanced Backend Development", "AI Integration"]
+    name = "Abid Subair"
+    role = "Full Stack Developer"
+    education = "B.Com Computer Application"
 
-    def goal(self):
-        return "Build useful and innovative digital products"
+    mission = "Build meaningful digital products"
+
+    technologies = {
+        "backend": ["Python", "Django", "FastAPI"],
+        "frontend": ["HTML", "CSS", "JavaScript", "React"],
+        "database": ["MySQL", "SQLite"],
+        "currently_exploring": ["AI", "React"]
+    }
+
+    def launch(self):
+        return "Mission in progress 🚀"
 ```
 
----
+</td>
+<td width="40%" align="center">
 
-## Featured Projects
-
-<div align="center">
-
-### SPOTLY
-**Travel & Place Discovery Platform**
-
-Discover interesting places and explore destinations through a modern web experience.
-
-<a href="https://github.com/abidsubair7">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif" width="100%" alt="Animated astronaut in space"/>
 
 <br/>
 
-### FRESHKART
-**Multi-Vendor Grocery E-Commerce Platform**
+**EXPLORING THE DIGITAL UNIVERSE**
 
-A grocery shopping platform designed to connect customers with multiple sellers.
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 🪐 TECHNOLOGY CONSTELLATION
+
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,react,js,html,css,bootstrap,mysql,sqlite,git,github,vscode&perline=7&theme=dark" />
+
+</div>
+
+---
+
+## 🌌 ACTIVE MISSIONS
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌍 SPOTLY
+
+**Planet 01 — Discovery**
+
+Travel and place discovery platform.
+
+`Python` `Django` `MySQL`
 
 <a href="https://github.com/abidsubair7">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_MISSION-38BDF8?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
+
+</td>
+<td width="50%">
+
+### 🛰️ WHERENEXT
+
+**Planet 02 — Navigation**
+
+Smart travel routes and nearby places.
+
+`Python` `Django` `Maps`
+
+<a href="https://github.com/abidsubair7">
+<img src="https://img.shields.io/badge/EXPLORE_MISSION-818CF8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🛸 FRESHKART
+
+**Planet 03 — Commerce**
+
+Multi-vendor grocery e-commerce platform.
+
+`Python` `Django` `Database`
+
+<a href="https://github.com/abidsubair7">
+<img src="https://img.shields.io/badge/EXPLORE_MISSION-34D399?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%">
+
+### 🚀 ABID AI
+
+**Planet 04 — Intelligence**
+
+Exploring AI-powered applications.
+
+`Python` `FastAPI` `AI`
+
+<a href="https://github.com/abidsubair7">
+<img src="https://img.shields.io/badge/EXPLORE_MISSION-A78BFA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 📡 DEEP SPACE TELEMETRY
+
+<img src="https://github-readme-stats.vercel.app/api?username=abidsubair7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1"/>
 
 <br/>
 
-### WHERENEXT
-**Smart Travel & Route Discovery**
-
-Explore routes, distances, travel information, and nearby places.
-
-<a href="https://github.com/abidsubair7">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## Tech Stack
-
-<div align="center">
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react" />
-
-### Backend
-<img src="https://skillicons.dev/icons?i=python,django,fastapi" />
-
-### Database
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-
-### Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-
-</div>
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abidsubair7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abidsubair7&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abidsubair7&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=abidsubair7&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=abidsubair7&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8"/>
 
 </div>
 
 ---
 
-## Contribution Graph
-
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abidsubair7&theme=tokyo-night&hide_border=true" width="100%" />
+## 🌠 GALACTIC ACTIVITY
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abidsubair7&bg_color=020617&color=38BDF8&line=818CF8&point=FFFFFF&area=true&hide_border=true&custom_title=Mission%20Activity%20Log"/>
 
 </div>
 
 ---
 
-## Let's Connect
-
 <div align="center">
 
-<a href="https://www.linkedin.com/in/abidsubair">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+## 📍 CONTACT FROM EARTH
 
 <a href="https://abidsubair.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8"/>
+</a>
+
+<a href="https://www.linkedin.com/in/abidsubair">
+<img src="https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
 </a>
 
 <a href="https://github.com/abidsubair7">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
 <br/><br/>
 
-### "Code is not just what I write. It's what I build."
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:312e81,100:020617&height=120&section=footer"/>
 
-</div>
+### END OF TRANSMISSION
 
-<div align="right">
-  <sub>Crafted with curiosity and a passion for development.</sub>
+`Made on Earth • Powered by Curiosity • Built for the Future`
+
 </div>
