@@ -12,7 +12,11 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
+<img
+  src="https://raw.githubusercontent.com/abozanona/pacman-contribution-graph/main/assets/demo/pacman-dark.svg"
+  width="100%"
+  alt="Pac-Man eating GitHub contributions"
+/>
 
 </div>
 
