@@ -1,95 +1,157 @@
-Hi there, I'm Abid Subair 👋
+<div align="center">
 
-Python Developer | Django Developer | Full Stack Developer
+# ABID SUBAIR
 
-I’m a B.Com Computer Application graduate passionate about building practical web applications and exploring modern technologies.
+### Python Developer / Django Developer / Full Stack Developer
 
-I enjoy turning ideas into functional, user-friendly digital products using Python, Django, and modern web technologies.
+<!-- Profile -->
 
-- 🔭 Currently building and improving full-stack web applications
-- 🌱 Learning advanced backend development and AI integration
-- 💻 Interested in Web Development, APIs, and Generative AI
-- 🎯 Working towards becoming a professional Full Stack Developer
-- 📍 Kerala, India
+<a href="https://abidsubair.vercel.app/">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=ABID%20SUBAIR&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Experiences&descAlignY=60&descSize=16" width="100%" />
+</a>
 
+<br/>
 
----
+### BUILD. CREATE. INNOVATE.
 
-🚀 Featured Projects
+Turning ideas into practical digital experiences with Python, Django, and modern web technologies.
 
-🌴 Naatilevide?
+<a href="https://abidsubair.vercel.app/">Portfolio</a> ·
+<a href="https://github.com/abidsubair7">GitHub</a> ·
+<a href="https://www.linkedin.com/in/abidsubair">LinkedIn</a>
 
-A Kerala-focused place discovery platform designed to help people explore interesting destinations across Kerala.
-
-Technologies: Python, Django, MySQL, HTML, CSS
-
-🧭 Spotly
-
-A travel and place discovery platform for exploring destinations and discovering interesting places.
-
-Technologies: Python, Django, HTML, CSS, JavaScript
-
-🛒 FreshKart
-
-A multi-vendor grocery e-commerce platform with product listings and shopping functionality.
-
-Technologies: Python, Django, MySQL, HTML, CSS, JavaScript
-
-🚆 WhereNext
-
-A travel discovery project focused on routes, train tracking, travel information, and nearby places.
-
-Technologies: Python, Django, APIs, OpenStreetMap
-
+</div>
 
 ---
 
-🛠️ Tech Stack
+## About Me
 
-Languages
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Abid Subair"
+        self.role = "Full Stack Developer"
+        self.education = "B.Com Computer Application"
+        self.languages = ["Python", "JavaScript"]
+        self.frameworks = ["Django", "FastAPI", "React"]
+        self.databases = ["MySQL", "SQLite"]
 
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+    def currently_learning(self):
+        return ["React", "Advanced Backend Development", "AI Integration"]
 
-Backend
-
-"Django" (https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-"FastAPI" (https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-Database
-
-"MySQL" (https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-"SQLite" (https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-Tools
-
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"VS Code" (https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
+    def goal(self):
+        return "Build useful and innovative digital products"
+```
 
 ---
 
-📊 GitHub Stats
+## Featured Projects
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=abidsubair7&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=abidsubair7&layout=compact&theme=tokyonight&hide_border=true)
+### SPOTLY
+**Travel & Place Discovery Platform**
 
+Discover interesting places and explore destinations through a modern web experience.
+
+<a href="https://github.com/abidsubair7">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/>
+
+### FRESHKART
+**Multi-Vendor Grocery E-Commerce Platform**
+
+A grocery shopping platform designed to connect customers with multiple sellers.
+
+<a href="https://github.com/abidsubair7">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/>
+
+### WHERENEXT
+**Smart Travel & Route Discovery**
+
+Explore routes, distances, travel information, and nearby places.
+
+<a href="https://github.com/abidsubair7">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-🌐 Connect With Me
+## Tech Stack
 
-""Portfolio" (https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge&logo=vercel&logoColor=white)" (https://abidsubair.vercel.app/)
+<div align="center">
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/abidsubair/)
+### Frontend
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react" />
 
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/abidsubair7)
+### Backend
+<img src="https://skillicons.dev/icons?i=python,django,fastapi" />
 
+### Database
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+
+### Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+
+</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+## GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=abidsubair7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abidsubair7&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=abidsubair7&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abidsubair7&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/abidsubair">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://abidsubair.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<a href="https://github.com/abidsubair7">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### "Code is not just what I write. It's what I build."
+
+</div>
+
+<div align="right">
+  <sub>Crafted with curiosity and a passion for development.</sub>
+</div>
