@@ -87,31 +87,31 @@ class AbidSubair:
 <tr>
 <td width="50%">
 
-### 🌍 SPOTLY
+### 🌍 Spotly
 
-**Planet 01 — Discovery**
+**Planet 01 — Discovery Nearby**
 
-Travel and place discovery platform.
+Spotly is a web-based travel and place discovery platform built using Python and Django. It helps users explore popular destinations, discover nearby attractions, and find interesting places through an interactive and user-friendly interface
 
-`Python` `Django` `MySQL`
+`Python` `Django` `MySQL` HTML` CSS
 
 <a href="https://github.com/abidsubair7">
-<img src="https://img.shields.io/badge/EXPLORE_MISSION-38BDF8?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://abidsubair.vercel.app/images/spotly.png"/>
 </a>
 
 </td>
 <td width="50%">
 
-### 🛰️ WHERENEXT
+### 🛰️ WhereNext
 
-**Planet 02 — Navigation**
+**Planet 02 — Travel Discovery**
 
-Smart travel routes and nearby places.
+WhereNext is a smart travel platform that helps users discover nearby places, track trains and buses, and explore routes with distance and travel-time information. It provides location-based suggestions to make travel planning easier and more convenient.
 
-`Python` `Django` `Maps`
+`Python` `Django` `Maps` `HTML` `CSS` `OpenStreet` `Leaflet`
 
 <a href="https://github.com/abidsubair7">
-<img src="https://img.shields.io/badge/EXPLORE_MISSION-818CF8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://abidsubair.vercel.app/images/where.png"/>
 </a>
 
 </td>
@@ -119,31 +119,31 @@ Smart travel routes and nearby places.
 <tr>
 <td width="50%">
 
-### 🛸 FRESHKART
+### 🛸 FreshKart
 
-**Planet 03 — Commerce**
+**Planet 03 — Online Grocery Store**
 
 Multi-vendor grocery e-commerce platform.
 
-`Python` `Django` `Database`
+`Python` `Django` `MySQL` `HTML` `CSS`  
 
 <a href="https://github.com/abidsubair7">
-<img src="https://img.shields.io/badge/EXPLORE_MISSION-34D399?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://abidsubair.vercel.app/images/frshkart.png"/>
 </a>
 
 </td>
 <td width="50%">
 
-### 🚀 ABID AI
+### 🚀 BusGo
 
-**Planet 04 — Intelligence**
+**Planet 04 — Bus Tracking & Travel Platform**
 
-Exploring AI-powered applications.
+BusGo is a web-based bus tracking platform that helps users find bus routes, check schedules, and track buses to make public transportation easier and more convenient.
 
-`Python` `FastAPI` `AI`
+`Python` `FastAPI` `JavaScript` `HTML` `CSS` `MySQL`
 
 <a href="https://github.com/abidsubair7">
-<img src="https://img.shields.io/badge/EXPLORE_MISSION-A78BFA?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://abidsubair.vercel.app/images/busgo.png"/>
 </a>
 
 </td>
