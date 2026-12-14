@@ -201,6 +201,10 @@ BusGo is a web-based bus tracking platform that helps users find bus routes, che
 <img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
+<a href="https://buymeacoffee.com/abidsubair" target="_blank">
+<img src="https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000"/>
+</a>
+
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:312e81,100:020617&height=120&section=footer"/>
