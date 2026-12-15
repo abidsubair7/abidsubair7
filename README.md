@@ -79,7 +79,7 @@ class AbidSubair:
 
 ## 🌌 ACTIVE MISSIONS
 
-<table>
+<!-- <table>
 <tr>
 <td width="50%">
 
@@ -144,7 +144,7 @@ Exploring AI-powered applications.
 
 </td>
 </tr>
-</table>
+</table> -->
 
 ---
 
